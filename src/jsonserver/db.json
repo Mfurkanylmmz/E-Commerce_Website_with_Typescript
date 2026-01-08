@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "36422",
+      "username": "furkan",
+      "password": "11",
+      "balance": 1000
+    },
+    {
+      "id": "28074",
+      "username": "mehmet",
+      "password": "1",
+      "balance": 1000
+    }
+  ]
+}
